@@ -1,0 +1,6 @@
+Datu kopa: Palmer Penguins (penguins.csv)
+Saite: https://github.com/allisonhorst/palmerpenguins/blob/main/inst/extdata/penguins.csv
+Tiešā lejupielādes saite: https://raw.githubusercontent.com/allisonhorst/palmerpenguins/main/inst/extdata/penguins.csv
+Lejupielādes datums: 2026-11-28
+Licence: CC0 1.0 (publiskais domēns)
+Datu autori: Dr. Kristen Gorman un Palmer Station LTER, Antarktīda (Gorman, Williams & Fraser, 2014)
